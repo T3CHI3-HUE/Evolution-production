@@ -27,7 +27,9 @@
         <a href="#Contact us">Contact us</a>
       </li>
     </ul>
+  <button id="theme-toggle" class="button">Switch Mode</button>
   </nav>
+
 
       <h1>
         <img class="logo" src="images/images.jpg"> EVOLUTION PRODUCTION</h1>
@@ -53,14 +55,15 @@
 
   <section id="Gallery">
     <h3>MASTERPIECE MANOR</h3>
+    <!--make the gallery section more dynamic-->
   <div class="gallery-container">
   <div class="gallery-section">
     <p class="gallery-description">CHILDREN PHOTOSHOOT</p>
     <div class="gallery-grid">
-       <img src="images/image9.jpeg" alt="image 1" onclick="openModal(this)">
-       <img src="images/image20.jpeg" alt="image 2" onclick="openModal(this)">
-       <img src="images/image24.jpeg" alt="image 3" onclick="openModal(this)">
-       <img src="images/IMG_E2540.JPG" alt="image 4" onclick="openModal(this)">
+       <img src="images/image9.jpeg" alt="1" onclick="openModal(this)">
+       <img src="images/image20.jpeg" alt="2" onclick="openModal(this)">
+       <img src="images/image24.jpeg" alt="3" onclick="openModal(this)">
+       <img src="images/IMG_E2540.JPG" alt="4" onclick="openModal(this)">
        <img src="images/IMG_E2541.JPG" alt="5" onclick="openModal(this)">
        <img src="images/IMG_E2542.JPG" alt="6" onclick="openModal(this)">
        <img src="images/IMG_E2543.JPG" alt="7" onclick="openModal(this)">
@@ -180,7 +183,7 @@
        <img src="images/image44.jpeg" alt="image 47" onclick="openModal(this)">
     </div>
   </div>
-
+<!--add videos gallery-->
   </div>
   <div id="modal" style="display:none;">
     <span class="close">&times;</span>
@@ -207,9 +210,14 @@
     <h5>LOCATE US</h5>
     <p class="contact-info"> 127, Victoria Street Ojota, Lagos State </p>
   </div>
+  <!--add a section where clients can book appointments-->
 </section>
 <script>
-  alert("Welcome to Evolution Production!")
+  alert("Welcome to Evolution Production!");
+  const themeToggle = document.getElementById("theme-toggle");
+      themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+      });
 </script>
 </body>
 </html>
