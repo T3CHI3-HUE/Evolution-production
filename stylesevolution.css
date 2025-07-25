@@ -40,20 +40,22 @@ h1 {
     text-decoration: double;
     padding-left: 0%;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color: #fff;
+    color: #636262;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
     margin-top: 30px;
     font-size:large;
 }
 .logo {
-    width: 10%;
-    height: 10%;
+    width: 5%;
+    height: 6%;
     padding-left: 0%;
-    border-radius: 20px;
+    border-radius: 30px;
     padding-top: 0%;
     margin-top: 30px;
 }
 .hero {
     background-image: url(images/image17.jpeg); 
+    overlay: rgba(0, 0, 0, 0.5); /* Optional: adds a dark overlay */
     background-size: cover;
     background-position: center;
     height: 90vh;
@@ -72,14 +74,14 @@ h1 {
     display: flex; /* Flexbox for layout */
     justify-content: space-between; /* Space between logo and links */
     align-items: center; /* Aligns items vertically */
-    color: #fff; /* Text color */
+    color: #00fff7; /* Text color */
 }
 .button{
     margin-left: 00px;
     
 }
 body{
-    background-color: #f0f0f0;
+    background-color: #fff;
     color: #333;
     transition: background-color 0.3s, color 0.3s;
 }
@@ -102,7 +104,7 @@ body.dark-mode{
     margin-right: 20px;
 }
 .nav-links a {
-    color: #fff;
+    color: #00fff7;
     text-decoration: none;
     font-size: 1em;
     font-weight: bold;
@@ -117,7 +119,8 @@ body.dark-mode{
     left: 28%;
     transform: translate(-50%, -50%);
     text-align: center;
-    color: #333333;
+    color: #eaeaea;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
     font-size: 250%;
     font-weight: 800;
     font-style: inherit;
@@ -129,7 +132,8 @@ body.dark-mode{
     left: 38%;
     transform: translate(-50%, -50%);
     text-align: center;
-    color: #fff;
+    color: #f5f5f5;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);;
     padding-top: 100px;
     font-size: 150%;
     font-weight: 300;
@@ -144,6 +148,7 @@ h2 {
     font-size: xx-large;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-weight: lighter;
+    color: #333;
 }
 .circle {
     width: 250px;
@@ -154,7 +159,6 @@ h2 {
     margin-top: 1%;
     border-radius: 50%;
     object-fit: cover;
-    background-image: url(images/images.jpg);
     background-size: cover;
 }
 .name {
@@ -172,6 +176,7 @@ h2 {
     position: relative;
     font-size: large;
     margin-bottom: 4%;
+    color: #333;
 }
 h3 {
     text-align: center;
@@ -179,6 +184,7 @@ h3 {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-weight: lighter;
     margin-bottom: 3%;
+    color: #333;
 }
 .gallery-container {
     width: 100%;
@@ -213,6 +219,7 @@ h3 {
     font-weight: 200;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-size: larger;
+    color: #333;
 }
 .image{
     width: 300px;
@@ -249,7 +256,7 @@ h5 {
 }
 .contact-info {
     text-align: center;
-    color: #fff;
+    color: #f0f0f0;
     padding-top: 3%;
 }
 .background {
@@ -272,4 +279,95 @@ h5 {
 }
 body {
     overflow-x: hidden; /* Prevents horizontal scrolling */
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 95%;
+  }
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.5em;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    align-items: flex-start;
+  }
+  .nav-links li {
+    margin-right: 0;
+  }
+  .hero {
+    height: 60vh;
+    padding: 20px 0;
+    background-position: center top;
+  }
+  h1 {
+    font-size: 1.1em;
+    margin-top: 10px;
+    text-align: center;
+    float: none;
+  }
+  .logo {
+    width: 60px;
+    height: 60px;
+    margin-top: 10px;
+  }
+  .text-overlay, .text-overlay1 {
+    font-size: 120%;
+    padding-top: 0;
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+    width: 90vw;
+    word-break: break-word;
+  }
+  .about-box, .gallery-container, .gallery-section {
+    max-width: 98vw;
+    padding: 0 2vw;
+  }
+  .circle {
+    width: 120px;
+    height: 120px;
+    margin-left: 0;
+    margin-top: 10px;
+    position: static;
+    display: block;
+  }
+  .name, .ceo {
+    margin-left: 0;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .statement {
+    font-size: 1em;
+    padding: 0.5em;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .gallery-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .gallery-grid img, .image {
+    width: 90vw;
+    height: auto;
+    max-width: 350px;
+    min-width: 150px;
+  }
+  .footer-bottom {
+    font-size: 1em;
+    padding: 20px 0 10px 0;
+    margin-top: 40px;
+  }
+  .background {
+    height: auto;
+    padding: 20px 0;
+  }
+  .icon {
+    width: 24px;
+    height: 24px;
+  }
 }
