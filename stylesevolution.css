@@ -453,7 +453,7 @@ h5 {
 }
 .contact-info {
     text-align: center;
-    color: #f0f0f0;
+    color: #00fff7;
     padding-top: 3%;
 }
 .background {
@@ -577,6 +577,7 @@ body {
   .contact-info {
     margin-top: 40px;
     padding-top: 40px;
+    color: #00fff7;
   }
   .icon {
     width: 24px;
